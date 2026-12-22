@@ -47,6 +47,10 @@ src/
 │                          # site copy, media / tech / organisation lookups
 └── images/                # Static assets; images/modes/ holds the thumbnails
 public/modes/<id>/         # Each mode's favicon
+kiln-run/                  # Crackpot, a phone game: its own package, not part of
+                           # the React app (npm run build, npm test in that folder)
+public/kiln-run/index.html # Built from kiln-run/, never edited by hand; served
+                           # at /Portfolio/kiln-run/
 ```
 
 ## Coding Standards & Conventions
